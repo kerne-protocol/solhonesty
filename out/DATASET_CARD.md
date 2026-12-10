@@ -26,28 +26,28 @@ configs:
 What each Solana stablecoin product **says** it pays, next to what it **actually
 paid**, measured from a share price rather than from a claim.
 
-Snapshot generated 2026-12-09T21:48:53.976Z. Window 30 days.
+Snapshot generated 2026-12-10T23:36:21.063Z. Window 30 days.
 13 products across 3 protocols,
 13 comparable, 0 published but not
 comparable. Realized figures: 5 by issuer_share_price_history, 2 by onchain_share_price, 6 by issuer_share_price_observed.
 
 | product | advertised | realized | gap | delivered | realized method |
 | --- | --- | --- | --- | --- | --- |
-| Kamino Lend USDC (Main market) | 1.6479 | 3.6755 | -2.0276 | 223.04 | issuer_share_price_history |
-| Kamino Lend USDG (Main market) | 7.2047 | 2.3772 | 4.8275 | 33 | issuer_share_price_history |
-| Kamino Lend PYUSD (Main market) | 2.8197 | 4.0516 | -1.2319 | 143.69 | issuer_share_price_history |
-| Kamino Lend USDT (Main market) | 3.1323 | 3.6172 | -0.4849 | 115.48 | issuer_share_price_history |
-| Kamino Lend USDS (Main market) | 3.0973 | 4.0488 | -0.9515 | 130.72 | issuer_share_price_history |
-| Save USDC (Main pool) | 3.78 | 4.5864 | -0.8064 | 121.33 | onchain_share_price |
-| Save USDT (Main pool) | 3.44 | 4.7296 | -1.2896 | 137.49 | onchain_share_price |
-| Jupiter Lend Earn USDC | 3.1175 | 4.2019 | -1.0844 | 134.79 | issuer_share_price_observed |
-| Jupiter Lend Earn JupUSD | 4.0496 | 6.2832 | -2.2335 | 155.15 | issuer_share_price_observed |
-| Jupiter Lend Earn USDT | 4.8538 | 4.2196 | 0.6342 | 86.93 | issuer_share_price_observed |
-| Jupiter Lend Earn USDS | 4.9377 | 4.8755 | 0.0622 | 98.74 | issuer_share_price_observed |
-| Jupiter Lend Earn USDG | 2.86 | 5.5976 | -2.7376 | 195.72 | issuer_share_price_observed |
-| Jupiter Lend Earn EURC | 23.3604 | 2.0448 | 21.3156 | 8.75 | issuer_share_price_observed |
+| Kamino Lend USDC (Main market) | 22.8969 | 3.8253 | 19.0717 | 16.71 | issuer_share_price_history |
+| Kamino Lend USDG (Main market) | 35.0545 | 2.7542 | 32.3003 | 7.86 | issuer_share_price_history |
+| Kamino Lend PYUSD (Main market) | 3.5926 | 3.9475 | -0.3549 | 109.88 | issuer_share_price_history |
+| Kamino Lend USDT (Main market) | 2.9487 | 3.5231 | -0.5745 | 119.48 | issuer_share_price_history |
+| Kamino Lend USDS (Main market) | 3.1546 | 4.0033 | -0.8487 | 126.9 | issuer_share_price_history |
+| Save USDC (Main pool) | 4.04 | 4.5362 | -0.4962 | 112.28 | onchain_share_price |
+| Save USDT (Main pool) | 3.44 | 4.6769 | -1.2369 | 135.96 | onchain_share_price |
+| Jupiter Lend Earn USDC | 3.0247 | 4.1575 | -1.1327 | 137.45 | issuer_share_price_observed |
+| Jupiter Lend Earn JupUSD | 4.2683 | 6.2351 | -1.9668 | 146.08 | issuer_share_price_observed |
+| Jupiter Lend Earn USDT | 4.4562 | 4.2155 | 0.2406 | 94.6 | issuer_share_price_observed |
+| Jupiter Lend Earn USDS | 4.9797 | 4.913 | 0.0667 | 98.66 | issuer_share_price_observed |
+| Jupiter Lend Earn USDG | 2.3675 | 5.6445 | -3.277 | 238.41 | issuer_share_price_observed |
+| Jupiter Lend Earn EURC | 4.1225 | 2.1027 | 2.0198 | 51.01 | issuer_share_price_observed |
 
-Widest gap among rows this board can rank: jupiter-lend-eurc, at 1.52 percent against the median of its own advertised history.
+Widest gap among rows this board can rank: jupiter-lend-eurc, at 1.47 percent against the median of its own advertised history.
 
 
 **Not every row on this board is denominated in dollars.** Jupiter Lend Earn EURC (EURC). Each such row is internally consistent, because its advertised and realized figures are both measured in its own unit, so its `gap_pct` is meaningful. Sorting the `advertised_pct` column across the whole board is not, because it puts two currencies in one ranking. The `symbol` column is what tells them apart.
@@ -70,23 +70,23 @@ distribution its spot reading was drawn from:
 
 | product | advertised now | advertised min | median | max | range | spot percentile | gap vs median |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kamino Lend USDC (Main market) | 1.6479 | 2.7979 | 3.7908 | 4.4616 | 1.59x | 0 | 0.1153 |
-| Kamino Lend USDG (Main market) | 7.2047 | 1.6677 | 2.5 | 7.2436 | 4.34x | 97.1 | 0.1228 |
-| Kamino Lend PYUSD (Main market) | 2.8197 | 1.2031 | 3.7742 | 7.9108 | 6.58x | 25.7 | -0.2774 |
-| Kamino Lend USDT (Main market) | 3.1323 | 2.7335 | 3.6835 | 8.691 | 3.18x | 22.9 | 0.0663 |
-| Kamino Lend USDS (Main market) | 3.0973 | 3.0931 | 4.0916 | 5.5373 | 1.79x | 5.7 | 0.0428 |
-| Save USDC (Main pool) | 3.78 | 2.26 | 3.455 | 5.18 | 2.29x | 59 | -1.1314 |
-| Save USDT (Main pool) | 3.44 | 1.34 | 1.97 | 5.17 | 3.86x | 66.8 | -2.7596 |
-| Jupiter Lend Earn USDC | 3.1175 | 3.0556 | 4.4614 | 14.6684 | 4.8x | 2.3 | 0.2595 |
-| Jupiter Lend Earn JupUSD | 4.0496 | 3.3032 | 4.7962 | 12.9505 | 3.92x | 14.8 | -1.487 |
-| Jupiter Lend Earn USDT | 4.8538 | 3.1175 | 4.034 | 14.1994 | 4.55x | 87.5 | -0.1856 |
-| Jupiter Lend Earn USDS | 4.9377 | 3.1175 | 4.2162 | 14.7143 | 4.72x | 80.5 | -0.6593 |
-| Jupiter Lend Earn USDG | 2.86 | 0.5616 | 4.5764 | 51.2956 | 91.34x | 6.3 | -1.0212 |
-| Jupiter Lend Earn EURC | 23.3604 | 1.5417 | 3.567 | 23.3604 | 15.15x | 100 | 1.5222 |
+| Kamino Lend USDC (Main market) | 22.8969 | 2.6781 | 3.8448 | 9.9335 | 3.71x | 100 | 0.0195 |
+| Kamino Lend USDG (Main market) | 35.0545 | 1.6677 | 2.5 | 17.0331 | 10.21x | 100 | -0.2542 |
+| Kamino Lend PYUSD (Main market) | 3.5926 | 1.2031 | 3.7181 | 7.9108 | 6.58x | 48.6 | -0.2294 |
+| Kamino Lend USDT (Main market) | 2.9487 | 2.7335 | 3.6407 | 8.691 | 3.18x | 8.6 | 0.1176 |
+| Kamino Lend USDS (Main market) | 3.1546 | 3.0935 | 4.0858 | 4.8238 | 1.56x | 11.4 | 0.0825 |
+| Save USDC (Main pool) | 4.04 | 2.26 | 3.48 | 5.18 | 2.29x | 64.7 | -1.0562 |
+| Save USDT (Main pool) | 3.44 | 1.34 | 1.98 | 5.17 | 3.86x | 66.7 | -2.6969 |
+| Jupiter Lend Earn USDC | 3.0247 | 3.0247 | 4.4562 | 14.6684 | 4.85x | 0 | 0.2987 |
+| Jupiter Lend Earn JupUSD | 4.2683 | 3.3032 | 4.7804 | 12.9505 | 3.92x | 27.1 | -1.4547 |
+| Jupiter Lend Earn USDT | 4.4562 | 3.1175 | 4.0496 | 14.1994 | 4.55x | 79.1 | -0.1659 |
+| Jupiter Lend Earn USDS | 4.9797 | 3.1175 | 4.2266 | 14.7143 | 4.72x | 82.9 | -0.6864 |
+| Jupiter Lend Earn USDG | 2.3675 | 0.5616 | 4.5711 | 51.2956 | 91.34x | 2.3 | -1.0734 |
+| Jupiter Lend Earn EURC | 4.1225 | 1.5417 | 3.5722 | 23.3604 | 15.15x | 76 | 1.4695 |
 
 Widest range in this snapshot: jupiter-lend-usdg, whose advertised figure ran from 0.56 percent to 51.30 percent over the window, a factor of 91.34.
 
-**11 row(s) in this snapshot were captured outside the middle half of their own recent range** (kamino-lend-usdc, kamino-lend-usdg, kamino-lend-pyusd, kamino-lend-usdt, kamino-lend-usds, jupiter-lend-usdc, jupiter-lend-jupusd, jupiter-lend-usdt, jupiter-lend-usds, jupiter-lend-usdg, jupiter-lend-eurc). For those rows, prefer `gap_vs_median_pct` over `gap_pct`.
+**9 row(s) in this snapshot were captured outside the middle half of their own recent range** (kamino-lend-usdc, kamino-lend-usdg, kamino-lend-usdt, kamino-lend-usds, jupiter-lend-usdc, jupiter-lend-usdt, jupiter-lend-usds, jupiter-lend-usdg, jupiter-lend-eurc). For those rows, prefer `gap_vs_median_pct` over `gap_pct`.
 
 `gap_vs_median_pct` is the same subtraction done against the median of the
 advertised figure's own published history rather than against one reading of it.
@@ -102,7 +102,7 @@ passage in this file.
 There is a longer version of this measurement that a protocol can commission **about itself**:
 <https://kerne.fi/disclosure-audit?src=hf-sol>
 
-The products below are picked out of **this snapshot**, closest to exact delivery first, rather than typed into this file. Today the rows landing nearest their own advertised rate are **Jupiter Lend Earn USDS** (98.74 percent of what it advertises) and **Kamino Lend USDT (Main market)** (115.48 percent of what it advertises).
+The products below are picked out of **this snapshot**, closest to exact delivery first, rather than typed into this file. Today the rows landing nearest their own advertised rate are **Jupiter Lend Earn USDS** (98.66 percent of what it advertises) and **Jupiter Lend Earn USDT** (94.6 percent of what it advertises).
 
 **What it is:** a Disclosure Integrity Audit, 499 US dollars flat, one report inside 72 hours of
 scope confirmation, commissioned by the protocol being reviewed and delivered privately to it. It
