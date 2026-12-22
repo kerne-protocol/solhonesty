@@ -26,28 +26,28 @@ configs:
 What each Solana stablecoin product **says** it pays, next to what it **actually
 paid**, measured from a share price rather than from a claim.
 
-Snapshot generated 2026-12-21T16:19:25.812Z. Window 30 days.
+Snapshot generated 2026-12-22T14:40:15.296Z. Window 30 days.
 13 products across 3 protocols,
 13 comparable, 0 published but not
 comparable. Realized figures: 5 by issuer_share_price_history, 2 by onchain_share_price, 6 by issuer_share_price_observed.
 
 | product | advertised | realized | gap | delivered | realized method |
 | --- | --- | --- | --- | --- | --- |
-| Kamino Lend USDC (Main market) | 4.6933 | 4.8191 | -0.1258 | 102.68 | issuer_share_price_history |
-| Kamino Lend USDG (Main market) | 4.6829 | 5.2225 | -0.5396 | 111.52 | issuer_share_price_history |
-| Kamino Lend PYUSD (Main market) | 3.7437 | 3.9305 | -0.1869 | 104.99 | issuer_share_price_history |
-| Kamino Lend USDT (Main market) | 3.4783 | 3.5355 | -0.0571 | 101.64 | issuer_share_price_history |
-| Kamino Lend USDS (Main market) | 4.2177 | 4.1742 | 0.0435 | 98.97 | issuer_share_price_history |
-| Save USDC (Main pool) | 3.74 | 4.137 | -0.397 | 110.62 | onchain_share_price |
-| Save USDT (Main pool) | 3.53 | 4.1587 | -0.6287 | 117.81 | onchain_share_price |
-| Jupiter Lend Earn USDC | 3.5722 | 3.7791 | -0.207 | 105.79 | issuer_share_price_observed |
-| Jupiter Lend Earn JupUSD | 3.8625 | 6.0239 | -2.1614 | 155.96 | issuer_share_price_observed |
-| Jupiter Lend Earn USDT | 3.3756 | 4.0691 | -0.6935 | 120.55 | issuer_share_price_observed |
-| Jupiter Lend Earn USDS | 6.0028 | 5.2679 | 0.7349 | 87.76 | issuer_share_price_observed |
-| Jupiter Lend Earn USDG | 3.3549 | 6.397 | -3.0421 | 190.68 | issuer_share_price_observed |
-| Jupiter Lend Earn EURC | 3.0556 | 2.4733 | 0.5824 | 80.94 | issuer_share_price_observed |
+| Kamino Lend USDC (Main market) | 6.7878 | 4.8731 | 1.9147 | 71.79 | issuer_share_price_history |
+| Kamino Lend USDG (Main market) | 4.6758 | 5.2982 | -0.6224 | 113.31 | issuer_share_price_history |
+| Kamino Lend PYUSD (Main market) | 3.7118 | 4 | -0.2883 | 107.77 | issuer_share_price_history |
+| Kamino Lend USDT (Main market) | 3.5012 | 3.5469 | -0.0456 | 101.3 | issuer_share_price_history |
+| Kamino Lend USDS (Main market) | 4.2173 | 4.1734 | 0.0439 | 98.96 | issuer_share_price_history |
+| Save USDC (Main pool) | 3.76 | 4.1265 | -0.3665 | 109.75 | onchain_share_price |
+| Save USDT (Main pool) | 3.53 | 4.0876 | -0.5576 | 115.8 | onchain_share_price |
+| Jupiter Lend Earn USDC | 3.9456 | 3.7908 | 0.1549 | 96.08 | issuer_share_price_observed |
+| Jupiter Lend Earn JupUSD | 4.7386 | 5.9794 | -1.2408 | 126.19 | issuer_share_price_observed |
+| Jupiter Lend Earn USDT | 3.3962 | 4.0479 | -0.6517 | 119.19 | issuer_share_price_observed |
+| Jupiter Lend Earn USDS | 5.9392 | 5.2939 | 0.6454 | 89.13 | issuer_share_price_observed |
+| Jupiter Lend Earn USDG | 3.3239 | 6.4006 | -3.0766 | 192.56 | issuer_share_price_observed |
+| Jupiter Lend Earn EURC | 3.2206 | 2.4926 | 0.728 | 77.4 | issuer_share_price_observed |
 
-Widest gap among rows this board can rank: jupiter-lend-eurc, at 0.89 percent against the median of its own advertised history.
+Widest gap among rows this board can rank: jupiter-lend-eurc, at 0.83 percent against the median of its own advertised history.
 
 
 **Not every row on this board is denominated in dollars.** Jupiter Lend Earn EURC (EURC). Each such row is internally consistent, because its advertised and realized figures are both measured in its own unit, so its `gap_pct` is meaningful. Sorting the `advertised_pct` column across the whole board is not, because it puts two currencies in one ranking. The `symbol` column is what tells them apart.
@@ -70,23 +70,23 @@ distribution its spot reading was drawn from:
 
 | product | advertised now | advertised min | median | max | range | spot percentile | gap vs median |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Kamino Lend USDC (Main market) | 4.6933 | 2.6781 | 4.1358 | 10.7321 | 4.01x | 71.4 | -0.6833 |
-| Kamino Lend USDG (Main market) | 4.6829 | 1.8326 | 2.5023 | 17.4033 | 9.5x | 68.6 | -2.7202 |
-| Kamino Lend PYUSD (Main market) | 3.7437 | 1.2031 | 3.3521 | 7.9108 | 6.58x | 60 | -0.5784 |
-| Kamino Lend USDT (Main market) | 3.4783 | 2.7335 | 3.5351 | 5.0506 | 1.85x | 45.7 | -0.0004 |
-| Kamino Lend USDS (Main market) | 4.2177 | 3.0935 | 4.0916 | 7.6416 | 2.47x | 68.6 | -0.0826 |
-| Save USDC (Main pool) | 3.74 | 2.26 | 3.54 | 5.18 | 2.29x | 58.2 | -0.597 |
-| Save USDT (Main pool) | 3.53 | 1.34 | 2.225 | 5.17 | 3.86x | 66.8 | -1.9337 |
-| Jupiter Lend Earn USDC | 3.5722 | 2.7983 | 4.3727 | 14.6684 | 5.24x | 17.9 | 0.5936 |
-| Jupiter Lend Earn JupUSD | 3.8625 | 3.3032 | 4.8381 | 12.9505 | 3.92x | 9.3 | -1.1858 |
-| Jupiter Lend Earn USDT | 3.3756 | 3.1175 | 4.0184 | 14.1994 | 4.55x | 14.3 | -0.0507 |
-| Jupiter Lend Earn USDS | 6.0028 | 3.1175 | 4.2996 | 14.7143 | 4.72x | 96.4 | -0.9683 |
-| Jupiter Lend Earn USDG | 3.3549 | 0.5616 | 4.4718 | 51.2956 | 91.34x | 14.3 | -1.9252 |
-| Jupiter Lend Earn EURC | 3.0556 | 1.5417 | 3.3652 | 23.3604 | 15.15x | 40.7 | 0.8919 |
+| Kamino Lend USDC (Main market) | 6.7878 | 2.6781 | 4.1571 | 10.7321 | 4.01x | 85.7 | -0.716 |
+| Kamino Lend USDG (Main market) | 4.6758 | 1.8326 | 2.5037 | 17.4033 | 9.5x | 68.6 | -2.7945 |
+| Kamino Lend PYUSD (Main market) | 3.7118 | 1.2031 | 3.4899 | 7.9108 | 6.58x | 54.3 | -0.5101 |
+| Kamino Lend USDT (Main market) | 3.5012 | 2.7335 | 3.5351 | 5.0506 | 1.85x | 45.7 | -0.0118 |
+| Kamino Lend USDS (Main market) | 4.2173 | 3.0935 | 4.1195 | 7.6416 | 2.47x | 65.7 | -0.0539 |
+| Save USDC (Main pool) | 3.76 | 2.26 | 3.54 | 5.18 | 2.29x | 59.2 | -0.5865 |
+| Save USDT (Main pool) | 3.53 | 1.34 | 2.28 | 5.17 | 3.86x | 66.7 | -1.8076 |
+| Jupiter Lend Earn USDC | 3.9456 | 2.7983 | 4.3518 | 14.6684 | 5.24x | 36.9 | 0.561 |
+| Jupiter Lend Earn JupUSD | 4.7386 | 3.3032 | 4.8328 | 12.9505 | 3.92x | 46.8 | -1.1466 |
+| Jupiter Lend Earn USDT | 3.3962 | 3.1175 | 4.0184 | 14.1994 | 4.55x | 14.9 | -0.0295 |
+| Jupiter Lend Earn USDS | 5.9392 | 3.1175 | 4.2996 | 14.7143 | 4.72x | 95.7 | -0.9943 |
+| Jupiter Lend Earn USDG | 3.3239 | 0.5616 | 4.4562 | 51.2956 | 91.34x | 12.8 | -1.9444 |
+| Jupiter Lend Earn EURC | 3.2206 | 1.5417 | 3.3239 | 23.3604 | 15.15x | 45.4 | 0.8313 |
 
 Widest range in this snapshot: jupiter-lend-usdg, whose advertised figure ran from 0.56 percent to 51.30 percent over the window, a factor of 91.34.
 
-**5 row(s) in this snapshot were captured outside the middle half of their own recent range** (jupiter-lend-usdc, jupiter-lend-jupusd, jupiter-lend-usdt, jupiter-lend-usds, jupiter-lend-usdg). For those rows, prefer `gap_vs_median_pct` over `gap_pct`.
+**4 row(s) in this snapshot were captured outside the middle half of their own recent range** (kamino-lend-usdc, jupiter-lend-usdt, jupiter-lend-usds, jupiter-lend-usdg). For those rows, prefer `gap_vs_median_pct` over `gap_pct`.
 
 `gap_vs_median_pct` is the same subtraction done against the median of the
 advertised figure's own published history rather than against one reading of it.
@@ -102,7 +102,7 @@ passage in this file.
 There is a longer version of this measurement that a protocol can commission **about itself**:
 <https://kerne.fi/disclosure-audit?src=hf-sol>
 
-The products below are picked out of **this snapshot**, closest to exact delivery first, rather than typed into this file. Today the rows landing nearest their own advertised rate are **Kamino Lend USDS (Main market)** (98.97 percent of what it advertises) and **Kamino Lend USDT (Main market)** (101.64 percent of what it advertises).
+The products below are picked out of **this snapshot**, closest to exact delivery first, rather than typed into this file. Today the rows landing nearest their own advertised rate are **Kamino Lend USDS (Main market)** (98.96 percent of what it advertises) and **Kamino Lend USDT (Main market)** (101.3 percent of what it advertises).
 
 **What it is:** a Disclosure Integrity Audit, 499 US dollars flat, one report inside 72 hours of
 scope confirmation, commissioned by the protocol being reviewed and delivered privately to it. It
