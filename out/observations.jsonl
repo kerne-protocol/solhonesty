@@ -1156,3 +1156,11 @@
 {"key":"jupiter-lend-usds","timestampSeconds":1798122479,"pricePerShare":1.0780171143634967,"advertisedPct":5.9922042320113,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
 {"key":"jupiter-lend-usdg","timestampSeconds":1798122479,"pricePerShare":1.0866069382328118,"advertisedPct":3.416925637403101,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
 {"key":"jupiter-lend-eurc","timestampSeconds":1798122479,"pricePerShare":1.0540573475938781,"advertisedPct":3.841763861338099,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
+{"key":"save-usdc","timestampSeconds":1798208456,"pricePerShare":1.3219393053515553,"advertisedPct":3.74,"slot":"485828461","source":"onchain:save-reserve"}
+{"key":"save-usdt","timestampSeconds":1798208456,"pricePerShare":1.3517292673224741,"advertisedPct":3.53,"slot":"485828462","source":"onchain:save-reserve"}
+{"key":"jupiter-lend-usdc","timestampSeconds":1798208457,"pricePerShare":1.0742730229549995,"advertisedPct":4.581580015279818,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
+{"key":"jupiter-lend-jupusd","timestampSeconds":1798208457,"pricePerShare":1.054630722325995,"advertisedPct":5.084713090160142,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
+{"key":"jupiter-lend-usdt","timestampSeconds":1798208457,"pricePerShare":1.062496636454988,"advertisedPct":3.9768317380802998,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
+{"key":"jupiter-lend-usds","timestampSeconds":1798208457,"pricePerShare":1.0781903508917985,"advertisedPct":6.119450710822605,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
+{"key":"jupiter-lend-usdg","timestampSeconds":1798208457,"pricePerShare":1.0867886239518312,"advertisedPct":3.3239007205259297,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
+{"key":"jupiter-lend-eurc","timestampSeconds":1798208457,"pricePerShare":1.054165238420849,"advertisedPct":3.706870960252018,"slot":null,"source":"issuer:jupiter-lend-earn-tokens"}
